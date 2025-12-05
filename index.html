@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>skibidizsoltika</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Pálfi <span style="color: #0f0f0f;">Máté úr</span> maroknyi csapata értékelése</h1>
+            <div class="progress">
+                <span class="progress-text">Értékelve: <span id="rated-count">1</span> / 11</span>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+            </div>
+        </header>
+
+        <div class="rating-container">
+            <div class="card-container" id="card-container">
+                <div class="card" id="current-card">
+                    <div class="card-image">
+                        <img id="person-image" src="" alt="Profilkép">
+                    </div>
+                    <div class="card-info">
+                        <h2 id="person-name">Név</h2>
+                    </div>
+                </div>
+            </div>
+
+            <div class="rating-section" id="rating-section">
+                <h3>Értékeld az alábbi szempontok alapján:</h3>
+
+                <div class="rating-grid">
+                    <div class="rating-category">
+                        <label>Kinézet</label>
+                        <div class="slider-container">
+                            <input type="range" min="1" max="10" value="5" class="slider" id="looks">
+                            <span class="slider-value" id="looks-value">5</span>
+                        </div>
+                    </div>
+
+                    <div class="rating-category">
+                        <label>Teljesítmény</label>
+                        <div class="slider-container">
+                            <input type="range" min="1" max="10" value="5" class="slider" id="performance">
+                            <span class="slider-value" id="performance-value">5</span>
+                        </div>
+                    </div>
+
+                    <div class="rating-category">
+                        <label>Potenciál</label>
+                        <div class="slider-container">
+                            <input type="range" min="1" max="10" value="5" class="slider" id="potential">
+                            <span class="slider-value" id="potential-value">5</span>
+                        </div>
+                    </div>
+
+                    <div class="rating-category">
+                        <label>Személyiség</label>
+                        <div class="slider-container">
+                            <input type="range" min="1" max="10" value="5" class="slider" id="personality">
+                            <span class="slider-value" id="personality-value">5</span>
+                        </div>
+                    </div>
+
+                    <div class="rating-category">
+                        <label>Humorérzék</label>
+                        <div class="slider-container">
+                            <input type="range" min="1" max="10" value="5" class="slider" id="humor">
+                            <span class="slider-value" id="humor-value">5</span>
+                        </div>
+                    </div>
+
+                    <div class="rating-category">
+                        <label>Intelligencia</label>
+                        <div class="slider-container">
+                            <input type="range" min="1" max="10" value="5" class="slider" id="intelligence">
+                            <span class="slider-value" id="intelligence-value">5</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="final-rating">
+                    <h3>Összességében hány csillagot adnál?</h3>
+                    <div class="stars" id="star-rating">
+                        <span class="star" data-rating="1">★</span>
+                        <span class="star" data-rating="2">★</span>
+                        <span class="star" data-rating="3">★</span>
+                        <span class="star" data-rating="4">★</span>
+                        <span class="star" data-rating="5">★</span>
+                    </div>
+                </div>
+
+                <button class="submit-btn" id="submit-btn">Tovább a következőre</button>
+            </div>
+        </div>
+
+        <div class="results-section" id="results-section" style="display: none;">
+            <h2>Minden értékelés kész!</h2>
+            <div class="results-container" id="results-container"></div>
+            <button class="restart-btn" id="restart-btn">Újrakezdés</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
